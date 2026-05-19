@@ -1,0 +1,10 @@
+numpy>=1.24
+cryptography>=42.0
+sentence-transformers>=2.7.0
+spacy>=3.7
+flask>=3.0
+flask-cors>=4.0
+pypdf>=4.0
+# Modelo español de spaCy (instalar con: python -m spacy download es_core_news_md)
+# Opcional para PQC real (si no está, se usa el backend didáctico):
+# pqcrypto>=0.3.4

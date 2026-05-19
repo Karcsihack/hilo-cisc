@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite
+*.sqlite3
+.venv/
+venv/
+env/
+.deps_ok
+
+# Entorno
+.env
+.env.local
+.env.production
+
+# Node / Next.js
+node_modules/
+.next/
+.turbo/
+
+# OS
+.DS_Store
+Thumbs.db
